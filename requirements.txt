@@ -1,0 +1,5 @@
+# Python dependencies
+pandas
+sqlite3
+datetime
+pip

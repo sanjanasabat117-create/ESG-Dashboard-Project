@@ -1,0 +1,13 @@
+# Data files
+*.csv
+*.db
+*.sqlite
+
+# Python/IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# Project Specific
+data_quality_summary.md
