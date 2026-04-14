@@ -1,5 +1,6 @@
 # Python dependencies
 pandas
-sqlite3
+sql
 datetime
-pip
+Power BI
+Excel
